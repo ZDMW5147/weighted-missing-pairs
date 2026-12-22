@@ -1,0 +1,33 @@
+Weighted missing pairs and directed triangles
+
+Attribution for the six-position data in degree.json and SixGrid.lean
+
+Nakamoto Umaru, Triangle bounds for the Caccetta–Häggkvist conjecture
+https://github.com/hhmm-umr/caccetta-haggkvist-triangle-bounds/tree/b6c3ac94aafaadfe1aec2898c916d9cb6597b32f
+https://doi.org/10.5281/zenodo.24853002
+
+Peiwei Wu and Qian Peng, Directed triangles at minimum outdegree 0.33793n
+https://github.com/zxcipo753/caccetta-haggkvist-farkas-bound-033793/tree/a5dce16ae724712e7fb01d1358c1cdc8ddffc559
+
+Umaru developed the six-position system and supplied the original
+certificates. Wu and Peng reoptimized the system using a stronger
+local missing-pair inequality. We retain the six-position label convention
+and used their last table as a starting point. Changes include the new
+local coefficient, degree threshold, tangent parameters, reoptimized
+multipliers and square factors. The Lean data reorder some roots,
+expand matches and encode integer matrices in a different format.
+
+The attached LICENSE contains the Apache License, Version 2.0
+for these materials. The license notice from Wu and Peng follows.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
